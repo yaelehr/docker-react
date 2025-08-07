@@ -1,0 +1,22 @@
+# Docker Compose configuration for React frontend development
+# Sets up a containerized development environment with hot reloading
+version: '3'
+services:
+  web:
+    build:
+      # because we want dockerfile.dev to be running need to add
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "3000:3000"
+    volumes:
+      - /app/node_modules
+      - .:/app
+  tests:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    volumes:
+      - /app/node_modules
+      - .:/app
+    command: [ "npm", "run", "test" ]
