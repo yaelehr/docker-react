@@ -7,7 +7,7 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
-          hello world my name is Yael Izralevitch :) :) :)
+          I was changed to feature branch, yes!:) :)
         </p>
         <a
           className="App-link"
